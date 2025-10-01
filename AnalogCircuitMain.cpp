@@ -43,7 +43,7 @@ int main(int argc, char** argv) {
 	glutCreateWindow("ANASIM");
 	glClearColor(1.0, 1.0, 1.0, 1.0);
 	glColor3f(1.0, 0.0, 0.0);
-	glPointSize(1.0);
+	glPointSize(3.0);
 	glMatrixMode(GL_PROJECTION);
 	glLoadIdentity();
 	gluOrtho2D(0.0, windowWidth, 0.0, scalingFactor * windowHeight);

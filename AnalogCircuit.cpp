@@ -8,6 +8,7 @@
 #define _USE_MATH_DEFINES
 #include <math.h>//M_PI
 #include <stdlib.h>//abs
+#include <unistd.h>//usleep
 
 #include "AnalogCircuit.h"
 #include "Capacitor.h"
@@ -34,7 +35,6 @@ void start() {
 }
 
 void AnalogCircuit::display(float R, float G, float B) {//draw a point on the screen
-//	glClear(GL_COLOR_BUFFER_BIT);
 	glColor3f(R, G, B);//RGB
 	glBegin(GL_POINTS);
 	glVertex2f(xpos, ypos);
@@ -106,7 +106,7 @@ void AnalogCircuit::run() {
 
         // Plot source voltage in black
         xpos = xoffset + (int)(((windowWidth - 2 * xoffset) * (time / timeMax)));
-        ypos = (windowHeight * V / Vpeak) / 2.0 + scalingFactor * windowHeight / 2.0;
+        ypos = (int)((windowHeight * V / Vpeak) / 2.0 + scalingFactor * windowHeight / 2.0);
         AnalogCircuit::display(0.0f, 0.0f, 0.0f);
 
 		CostFunctionV(I, V);
@@ -119,7 +119,7 @@ void AnalogCircuit::run() {
 
         // Plot source voltage in black (zero)
         xpos = xoffset + (int)(((windowWidth - 2 * xoffset) * (time / timeMax)));
-        ypos = (windowHeight * V / Vpeak) / 2.0 + scalingFactor * windowHeight / 2.0;
+        ypos = (int)((windowHeight * V / Vpeak) / 2.0 + scalingFactor * windowHeight / 2.0);
         AnalogCircuit::display(0.0f, 0.0f, 0.0f);
 
 		CostFunctionV(I, V);
