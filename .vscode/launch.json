@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/raghavjha/Desktop/Semester-5/SED500 Introduction to Software Engineering/Assigment 1",
+      "program": "/Users/raghavjha/Desktop/Semester-5/SED500 Introduction to Software Engineering/Assigment 1/build/Debug/outDebug"
+    }
+  ]
+}
