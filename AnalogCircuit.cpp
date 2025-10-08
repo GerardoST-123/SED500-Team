@@ -22,7 +22,21 @@ int windowWidth, windowHeight;
 double scalingFactor;
 
 void start() {
+	glClear(GL_COLOR_BUFFER_BIT);
 	cout << "BEGIN" << endl;
+	
+	// Draw axes first to ensure something is visible
+	glColor3f(0.0, 0.0, 0.0); // Black
+	glBegin(GL_LINES);
+	// Horizontal axis
+	glVertex2f(50, scalingFactor * windowHeight / 2.0);
+	glVertex2f(windowWidth - 50, scalingFactor * windowHeight / 2.0);
+	// Vertical axis  
+	glVertex2f(50, 0);
+	glVertex2f(50, scalingFactor * windowHeight);
+	glEnd();
+	glFlush();
+	
 	AnalogCircuit circuit("RLC.dat");
 	circuit.run();
 	cout << "Press any key + ENTER to end..." << endl;
@@ -40,6 +54,7 @@ void AnalogCircuit::display(float R, float G, float B) {//draw a point on the sc
 	glVertex2f(xpos, ypos);
 	glEnd();
 	glFlush();
+	glutSwapBuffers();
 }
 
 AnalogCircuit::AnalogCircuit(string filename) {//dump data to filename, initialize variables
