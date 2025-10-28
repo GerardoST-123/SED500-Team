@@ -22,37 +22,22 @@ using namespace std;
 
 int main(int argc, char** argv) {
 	glutInit(&argc, argv);
-	glutInitDisplayMode(GLUT_RGB | GLUT_DOUBLE);
-	if (argc >= 4) {
-		windowWidth = atoi(argv[1]);
-		windowHeight = atoi(argv[2]);
-		scalingFactor = atof(argv[3]);
-		cout << "Using args -> width=" << windowWidth << ", height=" << windowHeight << ", scale=" << scalingFactor << endl;
-	}
-	else {
-		cout << "Enter the width of the window: ";
-		if (!(cin >> windowWidth)) windowWidth = 1000;
-		cout << "Enter the height of the window: ";
-		if (!(cin >> windowHeight)) windowHeight = 500;
-		cout << "Enter the height scaling factor: ";
-		if (!(cin >> scalingFactor)) scalingFactor = 1.2;
-		cout << "Using -> width=" << windowWidth << ", height=" << windowHeight << ", scale=" << scalingFactor << endl;
-	}
+	glutInitDisplayMode(GLUT_RGB);
+	cout << "Enter the width of the window: ";
+	cin >> windowWidth;
+	cout << "Enter the height of the window: ";
+	cin >> windowHeight;
+	cout << "Enter the height scaling factor: ";
+	cin >> scalingFactor;
 	glutInitWindowSize(windowWidth, scalingFactor * windowHeight);
 	glutInitWindowPosition(0, 0);
 	glutCreateWindow("ANASIM");
-	
-	// macOS-specific OpenGL setup
 	glClearColor(1.0, 1.0, 1.0, 1.0);
-	glClear(GL_COLOR_BUFFER_BIT);
-	glColor3f(0.0, 0.0, 0.0);
-	glPointSize(2.0);
+	glColor3f(1.0, 0.0, 0.0);
+	glPointSize(1.0);
 	glMatrixMode(GL_PROJECTION);
 	glLoadIdentity();
 	gluOrtho2D(0.0, windowWidth, 0.0, scalingFactor * windowHeight);
-	glMatrixMode(GL_MODELVIEW);
-	glLoadIdentity();
-	
 	glutDisplayFunc(start);
 	glutMainLoop();
 

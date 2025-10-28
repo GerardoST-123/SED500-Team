@@ -2,21 +2,6 @@
 
 ## Build
 
-### macOS (Clang)
-```
-clang++ -std=c++17 \
-  AnalogCircuitMain.cpp AnalogCircuit.cpp \
-  -framework OpenGL -framework GLUT \
-  -o anasim
-```
-
-### Linux (GCC)
-```
-g++ -std=c++17 \
-  AnalogCircuitMain.cpp AnalogCircuit.cpp \
-  -lGL -lGLU -lglut \
-  -o anasim
-```
 
 ### Windows (MSVC)
 - Install freeglut via NuGet (nupengl.core) per assignment notes.
@@ -25,11 +10,13 @@ g++ -std=c++17 \
 
 ## Run
 ```
-./anasim
-```
+Use Build -> Build Solution
+Then, Debug -> Start without Debugging / Start with Debugging
 Enter window width, height, and scaling factor at prompts. Output data is saved to `RLC.dat`.
+```
 
 ## Notes
-- Includes are guarded to support Windows, macOS, and Linux.
+- Includes are guarded to support Windows.
+- Scaling factor less that 1.2 may not fully display the values as the lines go out of visible frame
 - Data columns: I, then voltages for C1, L1, R1.
 - Timestep, tolerance, and plotting scale are defined in `AnalogCircuit.h`.
