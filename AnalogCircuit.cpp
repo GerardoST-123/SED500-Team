@@ -8,7 +8,8 @@
 #define _USE_MATH_DEFINES
 #include <math.h>//M_PI
 #include <stdlib.h>//abs
-#include <unistd.h>//usleep
+
+
 
 #include "AnalogCircuit.h"
 #include "Capacitor.h"
@@ -54,7 +55,7 @@ void AnalogCircuit::display(float R, float G, float B) {//draw a point on the sc
 	glVertex2f(xpos, ypos);
 	glEnd();
 	glFlush();
-	glutSwapBuffers();
+	
 }
 
 AnalogCircuit::AnalogCircuit(string filename) {//dump data to filename, initialize variables

@@ -1,7 +1,7 @@
 ## ANASIM Project Plan (Assignment 1)
 
 ### Team
-- Names: <fill team member 1>, <fill team member 2> (<fill member 3>)
+- Names: Abdul Wadood Mohammed, Raghav Nareshkumar Jha, Gerardo Sandoval Trejo
 - Roles: Development, Graphics/Integration, QA/Documentation (rotate as needed)
 
 ### Scope
@@ -58,5 +58,5 @@ Total effort: ~60 hours (team). Cost: 60 × $50 = $3,000.
 - Regression: save RLC.dat snapshots; quick visual compare.
 
 ### Deliverables
-- Source code, `RLC.dat`, `ProjectPlan.md`, `Answers.md`, `README.md`.
+- Source code, `RLC.dat`, `ProjectPlan.md`, `README.md`.
 - Prototype by Oct 9 with basic plotting and output.

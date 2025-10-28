@@ -1,4 +1,4 @@
-//Inductor.h - concrete component for an inductor
+//Inductor.h
 
 #ifndef _INDUCTOR_H_
 #define _INDUCTOR_H_

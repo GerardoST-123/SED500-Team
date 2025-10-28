@@ -1,4 +1,4 @@
-//Resistor.h - concrete component for a resistor
+//Resistor.h
 
 #ifndef _RESISTOR_H_
 #define _RESISTOR_H_
@@ -16,9 +16,9 @@ public:
 
     std::string GetName() const override { return name; }
 
-    void Update() override { /* no internal state to update */ }
+    void Update() override{} /* No state to update */
 
-    double GetVoltage(double _current, double /*timestep*/) override {
+    double GetVoltage(double _current, double timestep) override {
         return _current * resistanceOhms;
     }
 

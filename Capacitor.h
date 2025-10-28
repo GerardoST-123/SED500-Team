@@ -1,4 +1,4 @@
-//Capacitor.h - concrete component for a capacitor
+//Capacitor.h
 
 #ifndef _CAPACITOR_H_
 #define _CAPACITOR_H_

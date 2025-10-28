@@ -8,7 +8,6 @@
 #define _COMPONENT_H_
 
 #include <iostream>
-#include <string>
 
 class Component {
 protected:
@@ -17,10 +16,9 @@ protected:
 	float Blue;
 	std::string name;
 public:
-	virtual ~Component() {}
 	virtual std::string GetName() const = 0;
 	virtual void Update() = 0;
-	virtual double GetVoltage(double _current, double timestep)=0;
+	virtual double GetVoltage(double _current, double timestep) = 0;
 	virtual void Display() = 0;
 };
 

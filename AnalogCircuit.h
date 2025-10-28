@@ -8,23 +8,11 @@
 
 #include <fstream>
 #include <list>
-#ifdef _WIN32
-#include <Windows.h>
-#include <gl/GL.h>
-#include <gl/GLU.h>
+#include <Windows.h>    
+#include <gl/GL.h>    
+#include <gl/GLU.h>    
 #include <gl/glut.h>
 #include <gl/freeglut.h>
-#else
-#ifdef __APPLE__
-#include <OpenGL/gl.h>
-#include <OpenGL/glu.h>
-#include <GLUT/glut.h>
-#else
-#include <GL/gl.h>
-#include <GL/glu.h>
-#include <GL/glut.h>
-#endif
-#endif
 #include "Component.h"
 
 extern int windowWidth, windowHeight;
